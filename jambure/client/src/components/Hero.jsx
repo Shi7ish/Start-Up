@@ -44,9 +44,9 @@ export default function Hero({ concern, onPick }) {
         </div>
 
         {clinic.heroImage ? (
-          <img src={clinic.heroImage} alt="Inside the clinic" className="aspect-[4/5] w-full rounded-t-full rounded-b-3xl object-cover" />
+          <img src={clinic.heroImage} alt="Inside the clinic" className="aspect-4/5 w-full rounded-t-full rounded-b-3xl object-cover" />
         ) : (
-          <div className="grid aspect-[4/5] place-items-center rounded-t-full rounded-b-3xl bg-sky-200/60 p-8 text-center text-slate-600">
+          <div className="grid aspect-4/5 place-items-center rounded-t-full rounded-b-3xl bg-sky-200/60 p-8 text-center text-slate-600">
             Add a photo of your clinic or team here
           </div>
         )}
