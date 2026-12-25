@@ -1,4 +1,4 @@
-# Jambure Dental Clinic website
+# Mangal Dental Clinic website
 
 React + Tailwind (client) and Express on Node + MongoDB (server). Needs Node 20.19 or newer, and MongoDB
 (installed locally, or a free MongoDB Atlas cluster).

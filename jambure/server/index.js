@@ -42,9 +42,6 @@ app.post('/api/appointments', limiter, async (req, res) => {
   const realDate = !Number.isNaN(day.getTime()) && day.toISOString().startsWith(date);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !realDate || date < todayInIndia())
     return res.status(400).json({ error: 'Please choose today or a later date.' });
-  if (day.getUTCDay() === 0)
-    return res.status(400).json({ error: 'We are closed on Sundays. Please pick another day.' });
-
   await Appointment.create({ name, phone, date, concern, note });
   res.status(201).json({ ok: true });
 });

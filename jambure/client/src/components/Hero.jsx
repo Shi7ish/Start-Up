@@ -11,9 +11,9 @@ export default function Hero({ concern, onPick }) {
         <div>
           <p className="flex items-center gap-2 text-sm font-semibold">
             <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
-            Open Mon–Sat · 10:00 AM – 8:30 PM
+            Open Daily · 9:00 AM – 10:30 PM
           </p>
-          <p className="mt-2 text-sm text-slate-600">Kalda Corner, New Usmanpura</p>
+          <p className="mt-2 text-sm text-slate-600">Dashmesh Nagar, New Usmanpura</p>
           <h1 className="mt-4 text-4xl font-semibold leading-tight md:text-5xl">{clinic.hero.title}</h1>
           <p className="mt-5 max-w-md text-lg text-slate-600">{clinic.hero.subtitle}</p>
 

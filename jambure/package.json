@@ -1,5 +1,5 @@
 {
-  "name": "jambure-dental-clinic",
+  "name": "mangal-dental-clinic",
   "private": true,
   "workspaces": ["client", "server"],
   "scripts": {
