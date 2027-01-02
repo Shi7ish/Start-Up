@@ -1,0 +1,10 @@
+{
+  "description": "Browse inspected pre-owned cars, compare specs and prices, estimate EMIs, and contact a trusted Chhatrapati Sambhajinagar showroom to book a test drive or sell your car.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
